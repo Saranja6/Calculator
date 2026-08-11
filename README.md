@@ -35,4 +35,6 @@ A simple and user-friendly calculator web application built using **HTML, CSS, a
 Calculator project created using HTML, CSS, and JavaScript.
 
 GitHub profile:https://github.com/Saranja6
+
+
 Linkedin Profile:https://www.linkedin.com/in/saranja-jeyaradnarajah-94a8353ba?utm_source=share_via&utm_content=profile&utm_medium=member_android
